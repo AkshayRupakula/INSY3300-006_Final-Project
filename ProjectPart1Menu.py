@@ -31,7 +31,6 @@ class Account:
         
         
         
-accounts = []
         
 
 
@@ -39,7 +38,7 @@ accounts = []
 
     
 #account find
-def find_account(user_id):
+def find_account(accounts, user_id):
     
     for account in accounts:
         
@@ -52,7 +51,7 @@ def find_account(user_id):
 
 
      
-def create_account():
+def create_account(accounts):
     
     first_name = input('Enter your first name: ')
     last_name = input('Enter your last name: ')
