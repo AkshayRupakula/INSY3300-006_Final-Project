@@ -101,15 +101,19 @@ def main_menu():
            create_account(accounts)
            
         elif option == '2':
-            
-            
-            print('\nMaking a stock bidding\n')
+            new_bidding = create_bidding(accounts, biddings)
+            if new_bidding is not None:
+                match_orders(biddings, askings, record_trade)
+                    print('\nMaking a stock bidding\n')
             
             
         elif option == '3':
-            print('\nMaking a stock asking\n')
-            # function  goes here 
-            
+           
+            new_asking = create_asking(accounts, askings)
+            if new_asking is not None: 
+                match_orders(biddings, askings, record_trade)
+                     print('\nMaking a stock asking\n')
+                
         elif option == '4':
             print('\nExiting main menu, thanks for using the exchange\n')
             
