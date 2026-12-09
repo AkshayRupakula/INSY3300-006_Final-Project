@@ -103,7 +103,7 @@ def main_menu():
         elif option == '2':
             new_bidding = create_bidding(accounts, biddings)
             if new_bidding is not None:
-                match_orders(biddings, askings, record_trade)
+                match_orders(biddings, askings, write_trade_record)
                     print('\nMaking a stock bidding\n')
             
             
@@ -111,7 +111,7 @@ def main_menu():
            
             new_asking = create_asking(accounts, askings)
             if new_asking is not None: 
-                match_orders(biddings, askings, record_trade)
+                match_orders(biddings, askings, write_trade_record)
                      print('\nMaking a stock asking\n')
                 
         elif option == '4':
