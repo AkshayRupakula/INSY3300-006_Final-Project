@@ -24,7 +24,7 @@ def find_match(bids, asks):
 
             if (
                 same_stock
-                and bid.price >= ask.price
+                and bid.bidding_price >= ask.asking_price
                 and bid.amount > 0
                 and ask.amount > 0
             ):
@@ -46,7 +46,7 @@ def execute_trade(bid, ask, write_trade_record) -> TradeRecord:
     trade: TradeRecord = {
         "stock_name": bid.stock_name.strip().upper(),
         "number_of_orders": executed_amount,
-        "execution_price": bid.price,
+        "execution_price": bid.bidding_price,
         "bidding_user_id": bid.user_id,
         "asking_user_id": ask.user_id,
     }
