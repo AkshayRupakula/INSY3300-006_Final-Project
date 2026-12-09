@@ -73,6 +73,11 @@ def create_account(accounts):
 #main menu will go last, we will add the functions into the prints
 
 def main_menu():
+    accounts = []
+    biddings = []
+    askings = []
+    
+    
     while True :
         
         print('\nWelcome to the Dallas Cav stock exchange main menu.')
@@ -93,11 +98,13 @@ def main_menu():
         
         if option == '1':
            print('\nCreating an account\n')
-           create_account()
+           create_account(accounts)
            
         elif option == '2':
+            
+            
             print('\nMaking a stock bidding\n')
-            # function goes here
+            
             
         elif option == '3':
             print('\nMaking a stock asking\n')
