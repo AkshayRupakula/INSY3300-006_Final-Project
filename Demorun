@@ -58,3 +58,21 @@ def find_account(accounts, user_id):
         
     return None
 
+
+def create_account(accounts):
+    
+    first_name = input('Enter your first name: ')
+    last_name = input('Enter your last name: ')
+    email = input('Enter your email address: ')
+    
+    
+    account = Account(first_name, last_name, email)
+    
+    accounts.append(account)
+    
+    print('\nAccount created!\n')
+    
+    print('Hello', account.first_name)
+    print('Your user ID is: ', account.user_id)
+    
+    
