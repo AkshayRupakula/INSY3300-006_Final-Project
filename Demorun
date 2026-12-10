@@ -75,7 +75,7 @@ def create_account(accounts):
     print('Hello', account.first_name)
     print('Your user ID is: ', account.user_id)
     
-    def create_bidding(accounts, biddings):  #validates user id is valid 
+def create_bidding(accounts, biddings):  #validates user id is valid 
         while True:
             user_input = input("Enter User ID (or type cancel to quit): ").strip()
             if user_input.lower() == "cancel":
@@ -333,7 +333,7 @@ def main_menu():
             new_bidding = create_bidding(accounts, biddings)
             if new_bidding is not None:
                 match_orders(biddings, askings, record_trade)
-                    print('\nMaking a stock bidding\n')
+            print('\nMaking a stock bidding\n')
             
             
         elif option == '3':
@@ -341,7 +341,7 @@ def main_menu():
             new_asking = create_asking(accounts, askings)
             if new_asking is not None: 
                 match_orders(biddings, askings, record_trade)
-                     print('\nMaking a stock asking\n')
+            print('\nMaking a stock asking\n')
                 
         elif option == '4':
             print('\nExiting main menu, thanks for using the exchange\n')
@@ -355,3 +355,6 @@ def main_menu():
             
 
 main_menu()
+
+
+
