@@ -36,3 +36,14 @@ class Asking:
         self.asking_price = asking_price
         self.amount = amount
         self.user_id = user_id
+
+def find_account(accounts, user_id):
+    
+    for account in accounts:
+        
+        if account.user_id == user_id:
+            
+            return account
+        
+    return None
+
