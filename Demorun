@@ -290,6 +290,64 @@ def match_orders(bids, asks, write_trade_record):
         if ask.amount == 0:
             asks.remove(ask)
 
+
+
+def main_menu():
+    accounts = []
+    biddings = []
+    askings = []
+    
+    
+    while True :
+        
+        print('\nWelcome to the Dallas Cav stock exchange main menu.')
+        
+        print('\nType the number in front of your desired function, e.g., "1"\n')
+        
+        print('1. Create an account\n')
+        
+        print('2. Make a stock bidding\n')
+        
+        print('3. Make a stock asking\n')
+        
+        print('4. Exit the stock exchange main menu\n')
+        
+        
+        option = input('\nPlease choose an option: \n')
+        
+        
+        if option == '1':
+           print('\nCreating an account\n')
+           create_account(accounts)
+           
+        elif option == '2':
+            new_bidding = create_bidding(accounts, biddings)
+            if new_bidding is not None:
+                match_orders(biddings, askings, record_trade)
+                    print('\nMaking a stock bidding\n')
+            
+            
+        elif option == '3':
+           
+            new_asking = create_asking(accounts, askings)
+            if new_asking is not None: 
+                match_orders(biddings, askings, record_trade)
+                     print('\nMaking a stock asking\n')
+                
+        elif option == '4':
+            print('\nExiting main menu, thanks for using the exchange\n')
+            
+            break
+            
+        else: 
+            print('\nInvalid option, try again\n')
+            
+            
+            
+
+main_menu()
+        
+
         print(
             f"{trade['number_of_orders']} order(s) successfully has been "
             f"executed at {trade['execution_price']:.2f}"
