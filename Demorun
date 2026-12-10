@@ -289,6 +289,15 @@ def match_orders(bids, asks, write_trade_record):
 
         if ask.amount == 0:
             asks.remove(ask)
+        
+
+        print(
+            f"{trade['number_of_orders']} order(s) successfully has been "
+            f"executed at {trade['execution_price']:.2f}"
+        )
+
+    return completed_trades
+
 
 
 
@@ -346,11 +355,3 @@ def main_menu():
             
 
 main_menu()
-        
-
-        print(
-            f"{trade['number_of_orders']} order(s) successfully has been "
-            f"executed at {trade['execution_price']:.2f}"
-        )
-
-    return completed_trades
