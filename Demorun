@@ -22,3 +22,17 @@ class Account:
         
         Account.next_id += 1
         
+class Bidding:
+    def __init__(self,stock_name: str, bidding_price: float, amount: int, user_id: int):
+        self.stock_name = stock_name
+        self.bidding_price = bidding_price
+        self.amount = amount
+        self.user_id = user_id
+    
+ 
+class Asking:
+    def __init__(self,stock_name: str, asking_price: float, amount: int, user_id: int):
+        self.stock_name = stock_name    
+        self.asking_price = asking_price
+        self.amount = amount
+        self.user_id = user_id
