@@ -37,6 +37,17 @@ class Asking:
         self.amount = amount
         self.user_id = user_id
 
+
+class TradeRecord(TypedDict):
+    """Field types for the dictionary passed to the record writer."""
+
+    stock_name: str
+    number_of_orders: int
+    execution_price: Decimal
+    bidding_user_id: str
+    asking_user_id: str
+
+
 def find_account(accounts, user_id):
     
     for account in accounts:
