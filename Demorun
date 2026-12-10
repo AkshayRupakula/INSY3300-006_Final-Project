@@ -2,6 +2,7 @@
 # demo run file 
 
 from decimal import Decimal
+from pathlib import Path
 from typing import TypedDict
 
 class Account: 
@@ -353,8 +354,8 @@ def main_menu():
             
             
             
-
-main_menu()
+if __name__ == "__main__":
+   main_menu()
 
 
 
